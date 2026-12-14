@@ -1,19 +1,20 @@
 ---
 name: Snake DNN
-tagline: Un serpente che impara a giocare da solo
-description: Snake in Pygame con un agente di Deep Q-Learning in Keras, con dodici sensori in ingresso, tre strati da 128 neuroni e quattro azioni. Nato per l'open day della scuola, per mostrare cosa si studia a informatica.
-highlight: Deep Q-Learning, scritto a mano
+tagline: Deep Q-Learning scritto a mano, non importato
+description: Snake in Pygame con un agente di reinforcement learning in Keras, con dodici sensori in ingresso, tre strati e quattro azioni. Memoria, campionamento e decadimento di epsilon scritti a mano, senza framework di RL.
+highlight: DQN a mano · 12 sensori · 4 azioni
 stack:
-  - Python
-  - Keras
-  - Pygame
-languages: [Python]
+  linguaggi: [Python]
+  machine-learning: [Keras]
+  giochi: [Pygame]
 types: [game, tool]
 priority: 4
 status: finished
 start_date: 2020-12
 end_date: 2020-12
 ---
+
+Un serpente che impara a giocare da solo, con un Deep Q-Learning scritto a mano invece di importato da una libreria.
 
 ## Contesto
 
@@ -76,6 +77,6 @@ Nessuna libreria che fa il lavoro al posto mio.
 
 ## Stato e limiti
 
-Progetto concluso, non più mantenuto: era una dimostrazione per l'open day, e ha funzionato per quello.
+Progetto concluso: era una dimostrazione per l'open day, e ha funzionato per quello.
 
 I limiti, e li dico perché sono la parte che mi ha insegnato di più: l'uscita usa **softmax** su valori che dovrebbero essere Q-value, e in un problema di questo tipo la softmax comprime i valori e rallenta l'apprendimento; il modello non viene salvato, quindi ogni esecuzione riparte da zero; è rimasto un `import` di un file che non esiste più, quindi il progetto così com'è non parte senza togliere quella riga; e i dodici input sono fissi, quindi il serpente non generalizza a griglie diverse.
