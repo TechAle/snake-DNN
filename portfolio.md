@@ -5,6 +5,7 @@ description: Snake in Pygame con un agente di reinforcement learning in Keras, c
 highlight: DQN a mano · 12 sensori · 4 azioni
 stack:
   linguaggi: [Python]
+  dati: [NumPy]
   machine-learning: [Keras]
   giochi: [Pygame]
 types: [game, tool]
